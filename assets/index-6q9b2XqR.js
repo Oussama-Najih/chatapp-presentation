@@ -225,8 +225,7 @@ x-connector { color:#14213D; border-width:3px; }
 </section>
 `,A1=`<section id="cover" class="sombre couv" lang="fr" data-transition="fade">
 <x-icon name="Lock" class="deco"></x-icon>
-<p class="eyebrow">[Établissement] · [Module]</p>
-<div>
+<div style="margin:auto 0">
 <h1>ChatApp</h1>
 <p class="sous">Messagerie instantanée chiffrée de bout en bout</p>
 </div>
