@@ -1,0 +1,37 @@
+<section id="sequence" lang="fr">
+<p class="eyebrow">04 · Conception · 3/4 · envoi d’un message</p>
+<h2>Diagramme de séquence</h2>
+<div class="diag">
+<x-connector x1="150" y1="70" x2="150" y2="680" head="none" style="border-style:dashed; color:#8A94A6; border-width:2px"></x-connector>
+<x-connector x1="491" y1="70" x2="491" y2="680" head="none" style="border-style:dashed; color:#8A94A6; border-width:2px"></x-connector>
+<x-connector x1="832" y1="70" x2="832" y2="680" head="none" style="border-style:dashed; color:#8A94A6; border-width:2px"></x-connector>
+<x-connector x1="1173" y1="70" x2="1173" y2="680" head="none" style="border-style:dashed; color:#8A94A6; border-width:2px"></x-connector>
+<x-connector x1="1514" y1="70" x2="1514" y2="680" head="none" style="border-style:dashed; color:#8A94A6; border-width:2px"></x-connector>
+<p class="head" style="left:10px">Alice · A1</p>
+<p class="head" style="left:351px">API REST</p>
+<p class="head" style="left:692px">SQL Server</p>
+<p class="head" style="left:1033px">Hub SignalR</p>
+<p class="head" style="left:1374px">Bob · B1</p>
+<p class="note" style="left:10px; top:196px">3. X3DH + Ratchet</p>
+<p class="note" style="left:1374px; top:468px">8. Déchiffrer</p>
+<x-connector x1="150" y1="120" x2="491" y2="120"></x-connector>
+<x-connector x1="491" y1="172" x2="150" y2="172" style="border-style:dashed"></x-connector>
+<x-connector x1="150" y1="288" x2="491" y2="288"></x-connector>
+<x-connector x1="491" y1="340" x2="832" y2="340"></x-connector>
+<x-connector x1="491" y1="392" x2="1173" y2="392"></x-connector>
+<x-connector x1="1173" y1="444" x2="1514" y2="444"></x-connector>
+<x-connector x1="1514" y1="560" x2="491" y2="560"></x-connector>
+<x-connector x1="491" y1="612" x2="832" y2="612"></x-connector>
+<x-connector x1="1173" y1="664" x2="150" y2="664" style="border-style:dashed"></x-connector>
+<p class="lbl" style="left:162px; top:83px; width:320px">1. Demander bundles</p>
+<p class="lbl" style="left:162px; top:135px; width:320px">2. IK, SPK, OPK</p>
+<p class="lbl" style="left:162px; top:251px; width:320px">4. POST /messages</p>
+<p class="lbl" style="left:503px; top:303px; width:320px">5. INSERT envois</p>
+<p class="lbl" style="left:844px; top:355px; width:320px">6. NouveauMessage</p>
+<p class="lbl" style="left:1185px; top:407px; width:320px">7. Push WebSocket</p>
+<p class="lbl" style="left:1185px; top:523px; width:320px">9. POST /accuses</p>
+<p class="lbl" style="left:503px; top:575px; width:320px">10. DELETE copies</p>
+<p class="lbl" style="left:162px; top:627px; width:320px">11. StatutMessage</p>
+</div>
+<aside>Alice chiffre une copie par appareil destinataire, le serveur la stocke et la pousse par WebSocket. Après l’accusé, la copie est supprimée et Alice voit « reçu ». Un appareil hors ligne récupère ses copies à la reconnexion via GET /en-attente.</aside>
+</section>

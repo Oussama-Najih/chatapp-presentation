@@ -1,0 +1,30 @@
+<section id="architecture" lang="fr">
+<p class="eyebrow">04 · Conception · 4/4</p>
+<h2>Diagramme d’architecture</h2>
+<div class="diag">
+<div class="band" style="top:0px"><p class="bn">Navigateur</p><p class="bs">React + WebCrypto</p></div>
+<div class="band" style="top:240px"><p class="bn">Serveur</p><p class="bs">ASP.NET Core 10</p></div>
+<div class="band" style="top:480px"><p class="bn">Données</p><p class="bs">persistance</p></div>
+<div class="comp" style="left:320px; top:45px"><h3>Interface React 19</h3><p>TypeScript · Vite 7</p></div>
+<div class="comp" style="left:780px; top:45px"><h3>Coffre crypto</h3><p>X3DH · Double Ratchet</p></div>
+<div class="comp" style="left:1240px; top:45px"><h3>IndexedDB</h3><p>Clés · historique local</p></div>
+<div class="comp" style="left:320px; top:285px"><h3>Hub SignalR</h3><p>/hubs/chat · présence</p></div>
+<div class="comp" style="left:780px; top:285px"><h3>Contrôleurs REST</h3><p>Auth · Messages · Clés</p></div>
+<div class="comp" style="left:1240px; top:285px"><h3>EF Core 10</h3><p>DbContext · migrations</p></div>
+<div class="comp" style="left:780px; top:525px"><h3>Stockage fichiers</h3><p>Médias chiffrés</p></div>
+<div class="comp" style="left:1240px; top:525px"><h3>SQL Server</h3><p>Base ChatAppDb</p></div>
+<x-connector x1="700" y1="100" x2="780" y2="100"></x-connector>
+<x-connector x1="1160" y1="100" x2="1240" y2="100"></x-connector>
+<x-connector x1="510" y1="155" x2="510" y2="285" head="both"></x-connector>
+<x-connector x1="970" y1="155" x2="970" y2="285"></x-connector>
+<x-connector x1="780" y1="340" x2="700" y2="340"></x-connector>
+<x-connector x1="1160" y1="340" x2="1240" y2="340"></x-connector>
+<x-connector x1="970" y1="395" x2="970" y2="525"></x-connector>
+<x-connector x1="1430" y1="395" x2="1430" y2="525"></x-connector>
+<p class="lbl fort" style="left:522px; top:205px; width:200px">WebSocket</p>
+<p class="lbl fort" style="left:982px; top:205px; width:220px">HTTPS + JWT</p>
+<p class="lbl fort" style="left:982px; top:445px; width:220px">fichiers chiffrés</p>
+<p class="lbl fort" style="left:1442px; top:445px; width:200px">SQL</p>
+</div>
+<aside>Le navigateur parle au serveur de deux façons : REST pour envoyer et rattraper, WebSocket pour recevoir en direct. Les contrôleurs notifient le hub après chaque enregistrement. En développement, Vite relaie /api et /hubs vers l’API en HTTPS.</aside>
+</section>

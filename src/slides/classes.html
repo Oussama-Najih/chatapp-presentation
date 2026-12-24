@@ -1,0 +1,49 @@
+<section id="classes" lang="fr">
+<p class="eyebrow">04 · Conception · 2/4 · entités principales</p>
+<h2>Diagramme de classes</h2>
+<div class="diag">
+<div class="cls" style="left:0px; top:0px"><p class="nom">CleUnique</p><p class="att">ClePublique : string<br>EstUtilisee : bool</p></div>
+<div class="cls" style="left:440px; top:0px"><p class="nom">BundleCles</p><p class="att">CleIdentitePublique<br>ClePreSigneePublique<br>SignaturePreCle</p></div>
+<div class="cls" style="left:880px; top:0px"><p class="nom">Appareil</p><p class="att">Nom : string<br>DateCreation<br>DerniereActivite</p></div>
+<div class="cls" style="left:0px; top:252px"><p class="nom">AccuseReception</p><p class="att">Statut : enum<br>DateRecu<br>DateLu</p></div>
+<div class="cls" style="left:440px; top:252px"><p class="nom">Message</p><p class="att">Type : TypeMessage<br>DateEnvoi<br>Supprime : bool</p></div>
+<div class="cls" style="left:880px; top:252px"><p class="nom">EnvoiChiffre</p><p class="att">Contenu : byte[]<br>DateCreation</p></div>
+<div class="cls" style="left:1320px; top:252px"><p class="nom">Utilisateur</p><p class="att">NumeroTelephone<br>NomAffiche<br>Role, EstSuspendu</p></div>
+<div class="cls" style="left:0px; top:504px"><p class="nom">Media</p><p class="att">TypeMime, Taille<br>EmpreinteSha256<br>UrlStockage</p></div>
+<div class="cls" style="left:440px; top:504px"><p class="nom">Conversation</p><p class="att">Type : Privee | Groupe<br>Nom<br>DateCreation</p></div>
+<div class="cls" style="left:880px; top:504px"><p class="nom">Participant</p><p class="att">Role, Sourdine<br>DateAjout</p></div>
+<x-connector x1="344" y1="88" x2="440" y2="88" head="none"></x-connector>
+<x-connector x1="784" y1="88" x2="880" y2="88" head="none"></x-connector>
+<x-connector x1="1224" y1="88" x2="1492" y2="252" route="hv" head="none"></x-connector>
+<x-connector x1="1052" y1="176" x2="1052" y2="252" head="none"></x-connector>
+<x-connector x1="344" y1="340" x2="440" y2="340" head="none"></x-connector>
+<x-connector x1="784" y1="340" x2="880" y2="340" head="none"></x-connector>
+<x-connector x1="612" y1="428" x2="612" y2="504" head="none"></x-connector>
+<x-connector x1="784" y1="592" x2="880" y2="592" head="none"></x-connector>
+<x-connector x1="1224" y1="592" x2="1492" y2="428" route="hv" head="none"></x-connector>
+<x-connector x1="172" y1="504" x2="172" y2="466" head="none"></x-connector>
+<x-connector x1="172" y1="466" x2="520" y2="466" head="none"></x-connector>
+<x-connector x1="520" y1="466" x2="520" y2="428" head="none"></x-connector>
+<p class="lbl fort" style="left:352px; top:51px; width:28px">*</p>
+<p class="lbl fort" style="left:410px; top:96px; width:28px">1</p>
+<p class="lbl fort" style="left:792px; top:51px; width:64px">0..1</p>
+<p class="lbl fort" style="left:850px; top:96px; width:28px">1</p>
+<p class="lbl fort" style="left:1232px; top:51px; width:28px">*</p>
+<p class="lbl fort" style="left:1500px; top:215px; width:28px">1</p>
+<p class="lbl fort" style="left:1016px; top:182px; width:28px">1</p>
+<p class="lbl fort" style="left:1060px; top:216px; width:28px">*</p>
+<p class="lbl fort" style="left:352px; top:303px; width:28px">*</p>
+<p class="lbl fort" style="left:410px; top:348px; width:28px">1</p>
+<p class="lbl fort" style="left:792px; top:303px; width:28px">1</p>
+<p class="lbl fort" style="left:850px; top:348px; width:28px">*</p>
+<p class="lbl fort" style="left:620px; top:434px; width:28px">*</p>
+<p class="lbl fort" style="left:620px; top:468px; width:28px">1</p>
+<p class="lbl fort" style="left:792px; top:555px; width:28px">1</p>
+<p class="lbl fort" style="left:850px; top:600px; width:28px">*</p>
+<p class="lbl fort" style="left:1232px; top:555px; width:28px">*</p>
+<p class="lbl fort" style="left:1500px; top:436px; width:28px">1</p>
+<p class="lbl fort" style="left:100px; top:470px; width:64px">0..1</p>
+<p class="lbl fort" style="left:528px; top:434px; width:64px">0..1</p>
+</div>
+<aside>Le message ne contient plus de texte : chaque destinataire reçoit son EnvoiChiffre, supprimé dès l’accusé de réception. Les clés publiques sont rattachées à l’appareil, pas à l’utilisateur. Contact, Signalement et Presence existent aussi mais ne sont pas affichés.</aside>
+</section>
